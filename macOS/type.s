@@ -7,7 +7,7 @@ _main:				// Start of main function
 	// In the main function, we will set up the logic to open a file
 	// and give ourself space to read the letters in the file we open.
 	// main is a special name: it tells the computer that this is the
-	// function to execute first. macOS calls it _main.
+	// function to execute first. macOS calls it _main
 
 	// I will break up all the sub-problems into their own little
 	// paragraphs. Feel free to come to office hours if you want to
